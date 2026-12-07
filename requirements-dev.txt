@@ -7,7 +7,7 @@
 
 pytest==9.2.0
 pytest-cov==7.1.0
-coverage==7.17.5
+coverage==7.18.0
 
 # Herramientas de los hooks de pre-commit (REQ-NET-49, IDLC v6.2.1 §7.2):
 # hooks `repo: local` que invocan estas herramientas instaladas desde el
